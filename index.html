@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+  <h1>Weather Dashboard</h1>
+
+  <form id="searchForm" class="search-row">
+    <input type="text" id="cityInput" placeholder="Enter city name (e.g. Mumbai)" autocomplete="off">
+    <button type="submit" id="searchBtn">Search</button>
+  </form>
+
+  <div id="statusArea"></div>
+
+  <div id="weatherCard" class="weather-card hidden">
+    <div class="location-row">
+      <h2 id="cityName">--</h2>
+      <span id="dateTime"></span>
+    </div>
+
+    <div class="main-metric">
+      <span id="temperature">--°</span>
+      <span id="weatherDesc">--</span>
+    </div>
+
+    <div class="metrics-grid">
+      <div class="metric">
+        <span class="metric-label">Feels Like</span>
+        <span id="feelsLike" class="metric-value">--°</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Humidity</span>
+        <span id="humidity" class="metric-value">--%</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Wind Speed</span>
+        <span id="windSpeed" class="metric-value">-- km/h</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Pressure</span>
+        <span id="pressure" class="metric-value">-- hPa</span>
+      </div>
+    </div>
+
+    <h3 class="forecast-title">Next 5 Days</h3>
+    <div id="forecastRow" class="forecast-row"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
